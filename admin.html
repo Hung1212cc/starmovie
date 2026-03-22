@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0b0f14;
+  color: white;
+}
+
+/* ===== LAYOUT ===== */
+.admin {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: #111C3F;
+  height: 100vh;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  color: #00d4ff;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 10px 0;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* HEADER */
+.header {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #333;
+}
+
+img {
+  width: 60px;
+}
+
+/* BUTTON */
+.btn {
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.edit { background: orange; }
+.delete { background: red; color: white; }
+.add { background: #00d4ff; margin-bottom: 15px; }
+
+/* FORM */
+.form-box {
+  background: #111C3F;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: none;
+}
+</style>
+</head>
+<body>
+<div class="admin">
+<div class="sidebar">
+  <h2>⭐ Admin</h2>
+  <a href="#">Dashboard</a>
+  <a href="#">Quản lý phim</a>
+  <a href="#">Người dùng</a>
+</div>
+<div class="main">
+<div class="header">🎬 Quản lý phim</div>
+<button class="btn add">+ Thêm phim</button>
+<table>
+  <tr>
+    <th>Ảnh</th>
+    <th>Tên phim</th>
+    <th>Năm</th>
+    <th>Hành động</th>
+  </tr>
+  <tr>
+    <td><img src="https://via.placeholder.com/100x150"></td>
+    <td>Tên phim 1</td>
+    <td>2025</td>
+    <td>
+      <button class="btn edit">Sửa</button>
+      <button class="btn delete">Xóa</button>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://via.placeholder.com/100x150"></td>
+    <td>Tên phim 2</td>
+    <td>2024</td>
+    <td>
+      <button class="btn edit">Sửa</button>
+      <button class="btn delete">Xóa</button>
+    </td>
+  </tr>
+</table>
+<div class="form-box">
+  <h3>Thêm / Sửa phim</h3>
+<input type="text" placeholder="Tên phim">
+<input type="text" placeholder="Tên tiếng Anh">
+<input type="number" placeholder="Năm phát hành">
+<input type="text" placeholder="Thể loại (Hành động, Anime...)">
+<input type="text" placeholder="Quốc gia">
+<input type="text" placeholder="Đạo diễn">
+<input type="text" placeholder="Diễn viên">
+<input type="text" placeholder="Thời lượng (VD: 120 phút)">
+<input type="text" placeholder="Số tập (nếu là phim bộ)">
+<input type="text" placeholder="Trạng thái (Đang chiếu / Hoàn thành)">
+<input type="text" placeholder="Link ảnh poster">
+<input type="text" placeholder="Link banner (ảnh ngang)">
+<input type="text" placeholder="Link video / iframe">
+<input type="text" placeholder="Điểm đánh giá (VD: 8.5)">
+<textarea placeholder="Mô tả phim"></textarea>
+  <button class="btn add">Lưu</button>
+</div>
+</div>
+</div>
+</body>
+</html>
