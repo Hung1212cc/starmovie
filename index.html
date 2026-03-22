@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>StarMovie - Xem phim</title>
-
-<style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <style>
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -20,7 +22,51 @@ header {
   align-items: center;
   gap: 20px;
 }
+nav {
+  display: flex;
+  gap: 20px;
+  background: #05132D;
+  padding: 10px 30px;
+}
 
+nav a {
+  color: white;
+  text-decoration: none;
+  position: relative;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+/* Mega menu */
+.mega-menu {
+  position: absolute;
+  top: 100%; /* dính sát xuống dưới */
+  left: 0;
+  background: #111C3F;
+  padding: 15px;
+  display: none;
+  flex-direction: column;
+  min-width: 150px;
+  border-radius: 8px;
+}
+
+/* Quan trọng nhất */
+.dropdown:hover .mega-menu {
+  display: flex;
+}
+
+/* Hover đẹp hơn */
+.mega-menu a {
+  padding: 5px 0;
+  color: #ccc;
+}
+
+.mega-menu a:hover {
+  color: #00d4ff;
+}
 .logo {
   font-size: 24px;
   color: #00d4ff;
@@ -187,17 +233,12 @@ footer {
 }
 </style>
 </head>
-
 <body>
-
-<!-- HEADER -->
 <header>
   <div class="logo">⭐ StarMovie</div>
-
   <div class="search">
     <input type="text" placeholder="Tìm kiếm phim, diễn viên...">
   </div>
-
   <nav>
     <a href="#">Trang chủ</a>
 
@@ -214,35 +255,26 @@ footer {
         <a href="#">Gia đình</a>
       </div>
     </div>
-
     <a href="#">Phim lẻ</a>
     <a href="#">Phim bộ</a>
     <a href="#">Top phim</a>
     <a href="#">Lịch chiếu</a>
   </nav>
-
   <div class="user-btn">
     <a href="#">👤 Thành viên</a>
   </div>
 </header>
-
-<!-- SLIDER -->
 <div class="slider">
   <img src="https://via.placeholder.com/1200x400">
-
   <div class="banner-content">
     <h2>Phim mới nổi bật</h2>
     <p>Phim bom tấn vừa ra mắt</p>
     <a href="#" class="watch-btn">Xem ngay</a>
   </div>
 </div>
-
-<!-- SEARCH -->
 <div class="search-box">
   <input type="text" placeholder="Tìm kiếm phim...">
 </div>
-
-<!-- PHIM LẺ -->
 <div class="section">
   <h2>🎬 Phim lẻ</h2>
   <div class="movie-grid">
@@ -255,8 +287,6 @@ footer {
     </div>
   </div>
 </div>
-
-<!-- PHIM BỘ -->
 <div class="section">
   <h2>📺 Phim bộ</h2>
   <div class="movie-grid">
@@ -269,11 +299,8 @@ footer {
     </div>
   </div>
 </div>
-
-<!-- FOOTER -->
 <footer>
   <p>© 2026 StarMovie - Xem phim miễn phí</p>
 </footer>
-
 </body>
 </html>
